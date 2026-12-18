@@ -286,6 +286,39 @@
         color: var(--ink-soft);
       }
 
+
+      /* ---------- projects ---------- */
+      #projects {
+        padding: 56px clamp(24px, 5vw, 64px);
+        border-bottom: none;
+      }
+      .thumb-placeholder {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        gap: 10px;
+        padding: 22px;
+        background: repeating-linear-gradient(0deg, var(--paper) 0 27px, var(--line) 27px 28px);
+      }
+      .thumb-placeholder .bars {
+        display: flex;
+        align-items: flex-end;
+        gap: 10px;
+        height: 55%;
+      }
+      .thumb-placeholder .bars i {
+        flex: 1;
+        border: 2px solid var(--ink);
+        background: #1e3b60;
+      }
+      .thumb-placeholder .bars i:nth-child(3n + 2) {
+        background: #482f1f;
+      }
+      .thumb-placeholder .bars i:nth-child(3n) {
+        background: #747272;
+      }
+
       /* ---------- skills ---------- */
       .skills-rows {
         display: flex;
@@ -491,6 +524,7 @@
         <span class="brand">divya rao</span>
         <div class="links">
           <a href="#work">work</a>
+          <a href="#projects">projects</a>
           <a href="#skills">skills</a>
           <a href="#about">about</a>
           <a href="#contact">contact</a>
@@ -566,6 +600,37 @@
               <div class="meta-row">Reduced testing efforts by 30%.</div>
             </div>
           </a>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="bar-head">
+          <h2>projects</h2>
+          <span class="cats">things I've built / side quests</span>
+        </div>
+        <div class="work-grid">
+          <a class="work-item" href="product-craft.html">
+            <div class="shadow" style="background: linear-gradient(135deg, #183152, #1e3b60)"></div>
+            <div class="front">
+              <div class="date-row">2026 · live</div>
+              <div class="title-row"><h3>ProductCraft</h3></div>
+              <div class="thumb" style="background: #fdfcfb"><img src="images/creatives/product-craft.png" alt="ProductCraft feature map: News, Books, Playground and Prep" style="object-fit: contain" /></div>
+              <div class="meta-row">PM news, book lessons and AI mock interviews.</div>
+            </div>
+          </a>
+          <div class="work-item">
+            <div class="shadow" style="background: linear-gradient(135deg, #482f1f, #130d09)"></div>
+            <div class="front">
+              <div class="date-row">2026 · internal tool</div>
+              <div class="title-row"><h3>Product Analytics Dashboard</h3></div>
+              <div class="thumb">
+                <div class="thumb-placeholder">
+                  <div class="bars"><i style="height: 40%"></i><i style="height: 65%"></i><i style="height: 50%"></i><i style="height: 85%"></i><i style="height: 70%"></i><i style="height: 100%"></i></div>
+                </div>
+              </div>
+              <div class="meta-row">Every PM metric, built on LehLah's DB.</div>
+            </div>
+          </div>
         </div>
       </section>
 
